@@ -1,16 +1,6 @@
 #include <iostream>
 #include <SFML/Graphics.hpp>
 
-class GravitySource
-{
-	sf::Vector2f pos;
-	float strength;
-public:
-	GravitySource() {
-
-	}
-};
-
 int main() {
 	unsigned int width = 640;
 	unsigned int height = 480;
